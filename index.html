@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slack Homepage</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .custom-curve {
+      border-radius: 0 0 50% 50% / 150px;
+    }
+  </style>
+</head>
+
+<body class="overflow-x-hidden bg-white text-[#1D1C1D]">
+  <!-- SECTION 1: Hero Area -->
+  <section class="bg-[#541554] text-white">
+    <div class="mx-auto max-w-[1400px] px-4 md:px-12">
+
+      <!-- SECTION 1A: Navigation -->
+      <nav class="flex h-20 items-center justify-between">
+        <!-- SECTION 1A-i: Logo and menu links -->
+        <div class="flex items-center">
+          <a href="#" class="mr-8 flex items-center text-2xl font-bold">
+            <svg class="mr-2 h-8 w-8" viewBox="0 0 54 54" aria-hidden="true">
+              <rect x="22" y="2" width="10" height="22" rx="5" fill="#36C5F0"/>
+              <rect x="2" y="22" width="22" height="10" rx="5" fill="#36C5F0"/>
+              <rect x="22" y="30" width="10" height="22" rx="5" fill="#2EB67D"/>
+              <rect x="30" y="22" width="22" height="10" rx="5" fill="#2EB67D"/>
+              <rect x="2" y="34" width="22" height="10" rx="5" fill="#ECB22E"/>
+              <rect x="34" y="2" width="10" height="22" rx="5" fill="#ECB22E"/>
+              <rect x="34" y="34" width="10" height="18" rx="5" fill="#E01E5A"/>
+              <rect x="2" y="34" width="18" height="10" rx="5" fill="#E01E5A"/>
+            </svg>
+            slack
+          </a>
+
+          <div class="hidden items-center gap-6 md:flex">
+            <a href="#" class="flex items-center font-medium hover:text-white">
+              Product
+              <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a href="#" class="flex items-center font-medium hover:text-white">
+              Solutions
+              <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a href="#" class="flex items-center font-medium hover:text-white">
+              Enterprise
+            </a>
+            <a href="#" class="flex items-center font-medium hover:text-white">
+              Resources
+              <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a href="#" class="font-medium hover:text-white">Pricing</a>
+          </div>
+        </div>
+
+        <!-- SECTION 1A-ii: Search and account actions -->
+        <div class="flex items-center gap-3">
+          <button class="hidden p-2 md:block" aria-label="Search">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" stroke-width="2"/>
+              <path stroke-linecap="round" stroke-width="2" d="M16 16l5 5"/>
+            </svg>
+          </button>
+
+          <a href="#" class="hidden font-medium md:block">Sign in</a>
+
+          <a href="#" class="hidden rounded-md border-[1.5px] border-white px-4 py-3 text-sm font-bold md:block">
+            TALK TO SALES
+          </a>
+
+          <a href="#" class="rounded-md bg-white px-3 py-3 text-sm font-bold text-[#541554] md:px-5">
+            TRY FOR FREE
+          </a>
+        </div>
+      </nav>
+
+      <!-- SECTION 1B: Notification banner -->
+      <div class="mb-8 mt-4 flex flex-col items-center justify-between rounded-xl bg-[#7C1F79] px-5 py-4 text-sm md:flex-row md:rounded-full">
+        <p class="mb-3 text-center md:mb-0 md:text-left">
+          Slack is your productivity platform
+        </p>
+        <div class="flex items-center gap-3">
+          <span>Meet the new Slack</span>
+          <button class="rounded-full bg-white p-1 text-[#541554]" aria-label="Close notification">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- SECTION 1C: Hero content -->
+      <div class="flex flex-col items-center md:flex-row">
+        <div class="w-full pb-10 md:w-[55%] md:pb-20 md:pr-10">
+          <h1 class="max-w-xl text-4xl font-bold leading-tight md:text-6xl md:leading-[70px]">
+            Slack is where the future works
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base md:text-lg">
+            Transform the way you work with one place for everyone and everything you need to get things done.
+          </p>
+
+          <div class="mt-8 flex flex-col space-y-4 md:flex-row md:space-x-4 md:space-y-0">
+            <a href="#" class="rounded-md bg-white px-6 py-4 text-center text-sm font-bold text-[#541554]">
+              TRY FOR FREE
+            </a>
+
+            <a href="#" class="flex items-center justify-center rounded-md bg-[#4285F4] px-5 py-3 text-sm font-bold">
+              <span class="mr-3 flex h-8 w-8 items-center justify-center rounded-sm bg-white text-xl font-bold text-[#4285F4]">
+                G
+              </span>
+              SIGN UP WITH GOOGLE
+            </a>
+          </div>
+
+          <p class="mt-5 text-sm text-white/80">
+            Slack is free to try for as long as you like
+          </p>
+        </div>
+
+        <div class="w-full md:w-[45%]">
+          <video
+            autoplay
+            loop
+            muted
+            playsinline
+            class="h-64 w-full object-cover md:h-96"
+          >
+            <source src="https://videos.pexels.com/video-files/3188991/3188991-hd_1920_1080_25fps.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Trusted companies -->
+  <section class="bg-[#F4EDE4] py-10">
+    <div class="mx-auto max-w-[1400px] px-4 md:px-12">
+      <p class="mb-8 text-center text-sm font-bold uppercase">
+        Trusted by companies all over the world
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-8 md:justify-evenly">
+        <span class="text-xl font-bold">airbnb</span>
+        <span class="text-xl font-bold">NASA</span>
+        <span class="text-xl font-bold">Uber</span>
+        <span class="text-xl font-bold">Target</span>
+        <span class="text-xl font-bold">THE NEW YORK TIMES</span>
+        <span class="text-xl font-bold">etsy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3A: Bring your team together -->
+  <section class="py-16 md:py-28">
+    <div class="mx-auto flex max-w-[1400px] flex-col items-center px-4 md:flex-row md:px-12 md:gap-16">
+      <div class="mb-8 w-full md:mb-0 md:w-[55%]">
+        <video autoplay loop muted playsinline class="h-64 w-full rounded-xl object-cover md:h-96">
+          <source src="https://videos.pexels/4873105/4873105-hd_1920_1080_25fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="w-full md:w-[45%]">
+        <h2 class="text-3xl font-bold leading-tight md:text-5xl">
+          Bring your team together
+        </h2>
+        <p class="mt-5 text-base md:text-lg">
+          At the heart of Slack are channels: organized spaces for everyone and everything you need for work.
+        </p>
+        <a href="#" class="mt-6 inline-flex items-center font-bold text-[#1264A3] hover:underline">
+          Learn more about channels
+          <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3B: Choose how you want to work -->
+  <section class="bg-[#F4EDE4] py-16 md:py-28">
+    <div class="mx-auto flex max-w-[1400px] flex-col items-center px-4 md:flex-row-reverse md:px-12 md:gap-16">
+      <div class="mb-8 w-full md:mb-0 md:w-[55%]">
+        <video autoplay loop muted playsinline class="h-64 w-full rounded-xl object-cover md:h-96">
+          <source src="https://videos.pexels.com/video-files/3255275/3255275-hd_1920_1080_25fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="w-full md:w-[45%]">
+        <h2 class="text-3xl font-bold leading-tight md:text-5xl">
+          Choose how you want to work
+        </h2>
+        <p class="mt-5 text-base md:text-lg">
+          In Slack, you've got all the flexibility to work when, where and how it's best for you.
+        </p>
+        <a href="#" class="mt-6 inline-flex items-center font-bold text-[#1264A3] hover:underline">
+          Learn more about flexible communication
+          <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3C: Move faster with tools -->
+  <section class="py-16 md:py-28">
+    <div class="mx-auto flex max-w-[1400px] flex-col items-center px-4 md:flex-row md:px-12 md:gap-16">
+      <div class="mb-8 w-full md:mb-0 md:w-[55%]">
+        <video autoplay loop muted playsinline class="h-64 w-full rounded-xl object-cover md:h-96">
+          <source src="https://videos.pexels.com/video-files/4050291/4050291-hd_1920_1080_25fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="w-full md:w-[45%]">
+        <h2 class="text-3xl font-bold leading-tight md:text-5xl">
+          Move faster with your tools
+        </h2>
+        <p class="mt-5 text-base md:text-lg">
+          With thousands of apps ready to install, Slack makes it easy to work with the tools you already use.
+        </p>
+        <a href="#" class="mt-6 inline-flex items-center font-bold text-[#1264A3] hover:underline">
+          Learn more about the Slack platform
+          <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4A: Enterprise CTA -->
+  <section class="relative px-4 py-16 text-center md:py-28">
+    <div class="absolute left-[8%] top-10 hidden text-5xl md:block">🚀</div>
+    <div class="absolute right-[10%] top-8 hidden text-5xl md:block">💬</div>
+    <div class="absolute left-[15%] bottom-10 hidden text-4xl md:block">🎉</div>
+    <div class="absolute right-[18%] bottom-12 hidden text-4xl md:block">✨</div>
+    <div class="absolute left-[38%] top-6 hidden text-3xl md:block">📌</div>
+    <div class="absolute right-[38%] bottom-6 hidden text-3xl md:block">💜</div>
+
+    <h2 class="mx-auto max-w-3xl text-3xl font-bold md:text-5xl">
+      Teams large and small rely on Slack
+    </h2>
+    <p class="mx-auto mt-5 max-w-2xl text-base md:text-lg">
+      Slack securely scales up to support collaboration at the world's biggest companies.
+    </p>
+
+    <div class="mt-8 flex flex-col justify-center gap-3 md:flex-row">
+      <a href="#" class="rounded-md bg-[#541554] px-6 py-4 text-sm font-bold text-white">
+        MEET SLACK FOR ENTERPRISE
+      </a>
+      <a href="#" class="rounded-md border-[1.5px] border-[#541554] px-6 py-4 text-sm font-bold text-[#541554]">
+        TALK TO SALES
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 4B: Statistics -->
+  <section class="px-4 pb-16 md:px-12 md:pb-20">
+    <div class="mx-auto flex max-w-[1000px] flex-col gap-10 md:flex-row md:justify-evenly">
+      <div class="text-center md:text-left">
+        <p class="text-5xl font-bold text-[#541554]">85%</p>
+        <p class="mt-3 max-w-[180px] text-sm">of users say Slack improves communication</p>
+      </div>
+
+      <div class="text-center md:text-left">
+        <p class="text-5xl font-bold text-[#541554]">86%</p>
+        <p class="mt-3 max-w-[180px] text-sm">feel their ability to work remotely improved</p>
+      </div>
+
+      <div class="text-center md:text-left">
+        <p class="text-5xl font-bold text-[#541554]">88%</p>
+        <p class="mt-3 max-w-[180px] text-sm">feel more connected to their teams</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4C: Customer testimonial -->
+  <section class="pb-16 md:pb-20">
+    <div class="mx-auto flex max-w-[1400px] flex-col items-center bg-[#F4EDE4] md:flex-row">
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        class="h-64 w-full object-cover md:h-96 md:w-[45%] md:rounded-tr-full md:rounded-br-full"
+      >
+        <source src="https://videos.pexels.com/video-files/3209298/3209298-hd_1920_1080_25fps.mp4" type="video/mp4" />
+      </video>
+
+      <blockquote class="w-full px-6 py-10 md:w-[55%] md:px-12">
+        <p class="text-2xl italic md:text-3xl">
+          “We were able to create a more connected, productive and inclusive environment for everyone.”
+        </p>
+        <footer class="mt-6">
+          <strong>Jennifer Chen</strong>
+          <p class="text-sm">VP of Operations, Acme Corporation</p>
+        </footer>
+        <a href="#" class="mt-6 inline-flex items-center font-bold text-[#1264A3] hover:underline">
+          Watch the customer story
+          <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Feature cards -->
+  <section class="bg-[#F4EDE4] py-16">
+    <div class="mx-auto max-w-[1400px] px-4 md:px-12">
+      <h2 class="mb-10 text-center text-3xl font-bold md:text-5xl">
+        Explore Slack
+      </h2>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <article class="relative min-h-[300px] rounded-xl bg-white p-8 shadow-sm transition-all duration-200 ease-in-out hover:scale-[1.05]">
+          <p class="text-sm text-gray-500">Slack 101</p>
+          <h3 class="mt-3 text-2xl font-bold">A guide to Slack for admins</h3>
+          <a href="#" class="absolute bottom-6 left-8 flex items-center font-bold text-[#1264A3]">
+            LEARN MORE
+            <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <article class="relative min-h-[300px] rounded-xl bg-white p-8 shadow-sm transition-all duration-200 ease-in-out hover:scale-[1.05]">
+          <p class="text-sm text-gray-500">Customer stories</p>
+          <h3 class="mt-3 text-2xl font-bold">How teams work better together</h3>
+          <a href="#" class="absolute bottom-6 left-8 flex items-center font-bold text-[#1264A3]">
+            WATCH STORY
+            <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <article class="relative min-h-[300px] rounded-xl bg-white p-8 shadow-sm transition-all duration-200 ease-in-out hover:scale-[1.05]">
+          <p class="text-sm text-gray-500">Solutions</p>
+          <h3 class="mt-3 text-2xl font-bold">Slack for every kind of team</h3>
+          <a href="#" class="absolute bottom-6 left-8 flex items-center font-bold text-[#1264A3]">
+            EXPLORE SOLUTIONS
+            <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <article class="relative min-h-[300px] rounded-xl bg-white p-8 shadow-sm transition-all duration-200 ease-in-out hover:scale-[1.05]">
+          <p class="text-sm text-gray-500">Resources</p>
+          <h3 class="mt-3 text-2xl font-bold">Tips and tools for successful work</h3>
+          <a href="#" class="absolute bottom-6 left-8 flex items-center font-bold text-[#1264A3]">
+            VIEW RESOURCES
+            <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6A: Footer CTA -->
+  <section class="custom-curve bg-[#4A154B] px-4 py-16 text-center text-white md:py-20">
+    <h2 class="text-3xl font-bold md:text-5xl">
+      Welcome to where the future works
+    </h2>
+
+    <div class="mt-8 flex flex-col justify-center gap-3 md:flex-row">
+      <a href="#" class="rounded-md bg-white px-6 py-4 text-sm font-bold text-[#541554]">
+        TRY FOR FREE
+      </a>
+      <a href="#" class="rounded-md border-[1.5px] border-white px-6 py-4 text-sm font-bold">
+        TALK TO SALES
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 6B: Footer navigation -->
+  <footer>
+    <div class="mx-auto max-w-[1400px] px-4 py-14 md:px-12">
+      <div class="grid grid-cols-2 gap-8 md:flex md:justify-between">
+        <div class="col-span-2 mb-4 md:mb-0">
+          <a href="#" class="flex items-center text-2xl font-bold text-[#541554]">
+            slack
+          </a>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">WHY SLACK?</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="hover:text-[#1264A3]">Slack vs. Email</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Channels</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Engagement</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Scale</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">PRODUCT</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="hover:text-[#1264A3]">Features</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Integrations</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Enterprise</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Security</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">PRICING</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="hover:text-[#1264A3]">Plans</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Paid vs. Free</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">RESOURCES</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="hover:text-[#1264A3]">Partners</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Developers</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Community</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Help Center</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">COMPANY</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="hover:text-[#1264A3]">About Us</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Leadership</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">News</a></li>
+            <li><a href="#" class="hover:text-[#1264A3]">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 6C: Footer bottom -->
+    <div class="border-t">
+      <div class="mx-auto flex max-w-[1400px] flex-col justify-between gap-6 px-4 py-6 md:flex-row md:px-12">
+        <div class="flex flex-wrap gap-5 text-xs font-bold">
+          <a href="#" class="hover:text-[#1264A3]">Status</a>
+          <a href="#" class="hover:text-[#1264A3]">Privacy</a>
+          <a href="#" class="hover:text-[#1264A3]">Terms</a>
+          <a href="#" class="hover:text-[#1264A3]">Cookie Preferences</a>
+          <a href="#" class="hover:text-[#1264A3]">Contact Us</a>
+          <a href="#" class="hover:text-[#1264A3]">Change Region</a>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <a href="#" aria-label="Twitter">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+
+          <a href="#" aria-label="LinkedIn">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.602 0 4.268 2.37 4.268 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452z"/>
+            </svg>
+          </a>
+
+          <a href="#" aria-label="YouTube">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.016 3.016 0 0 0 .501 6.186C0 8.07 0 12 0 12s0 3.93.501 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
